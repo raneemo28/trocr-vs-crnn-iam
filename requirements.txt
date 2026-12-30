@@ -1,0 +1,9 @@
+torch
+torchvision
+pandas
+pyarrow
+Pillow
+numpy
+matplotlib
+seaborn
+editdistance

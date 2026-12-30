@@ -1,0 +1,5 @@
+# only for lib/augmentation (scene-text set; not needed for the IAM notebooks); also needs ImageMagick
+opencv-contrib-python-headless<5
+scikit-image
+scipy
+wand
